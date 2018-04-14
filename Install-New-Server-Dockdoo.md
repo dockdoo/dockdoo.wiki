@@ -1,6 +1,6 @@
 # Scaffolding configuration
 1. Create a new github repository `[reponame]` for the new client, we must have a domain and a cleaned Server access.
-    - :warning: The repository must be private
+    - The repository must be **private** :warning:
 2. Clone the scaffolding docker in your local machine
     - `git clone https://github.com/dockdoo/aldabase.git [reponame]`
 3. Rename the name of the remote repository to upstream 
