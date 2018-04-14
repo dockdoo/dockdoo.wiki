@@ -9,7 +9,7 @@
     - `git remote add origin https://github.com/dockdoo/[reponame].git`
 5. Feel free to customize the docker (min. `DOMAIN_TEST` and `DOMAIN_PROD` domains in .env)
 6. Push the repository into the client `[reponame]`
-    - `git push origin upstream`
+    - `git push -u origin 10.0`
 
 # Server configuration
 1. We must create an environment variable `CLIENT` with the repository name:
