@@ -6,7 +6,7 @@
 3. Rename the name of the remote repository to upstream 
     - `git remote rename origin upstream`
 4. Add the repository created for the client as origin
-    - `git remote add origin https://github.com/dockdoo/[reponame]`
+    - `git remote add origin https://github.com/dockdoo/[reponame].git`
 5. Feel free to customize the docker (min. `DOMAIN_TEST` and `DOMAIN_PROD` domains in .env)
 6. Push the repository into the client `[reponame]`
     - `git push origin upstream`
