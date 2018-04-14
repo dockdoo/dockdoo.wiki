@@ -1,12 +1,26 @@
-# PRE:
-1. Create a new github repository to new client, we must have a domain and a cleaned Server access.
-2. Clone the scaffolding docker in the new repo, and feel free to customize it (min. prod and test domains in .env)
-3. We must create a env variable CLIENT with the repository name:
-edit .bashrc (nano /root/.bashrc) and add export CLIENT="[reponame]"
+# Scaffolding configuration
+1. Create a new github repository `[reponame]` for the new client, we must have a domain and a cleaned Server access.
+    - :warning: The repository must be private
+2. Clone the scaffolding docker in your local machine
+    - `git clone https://github.com/dockdoo/aldabase.git [reponame]`
+3. Rename the name of the remote repository to upstream 
+    - `git remote rename origin upstream`
+4. Add the repository created for the client as origin
+    - `git remote add origin https://github.com/dockdoo/[reponame]`
+5. Feel free to customize the docker (min. `DOMAIN_TEST` and `DOMAIN_PROD` domains in .env)
+6. Push the repository into the client `[reponame]`
+    - `git push origin upstream`
+
+# Server configuration
+1. We must create an environment variable `CLIENT` with the repository name:
+    - edit `.bashrc (nano /root/.bashrc)` and add `export CLIENT="[reponame]"`
 
 # Go!
-1. Clone this repo in your local machine
-2. You must set dockdoo-install variables (version, gituser, gitpwd, produrl, testurl)
+1. If you have not already done so, clone the dockdoo repo in your local machine
+    - `git clone https://github.com/dockdoo/dockdoo.git`
+2. You must set `dockdoo-install` variables to access the private repository of the client
+    - version, gituser, gitpwd, produrl, testurl
 3. Execute the script:`ssh root@remoteServer "bash -s" < ./dockdoo-install`
+4. Praise the Lord of dockdoo to work properly :pray:
 
 
