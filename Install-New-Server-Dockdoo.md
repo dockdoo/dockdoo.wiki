@@ -8,7 +8,8 @@
 4. Add the repository created for the client as origin
     - `git remote add origin https://github.com/dockdoo/[reponame].git`
 5. Feel free to customize the docker (min. `DOMAIN_TEST` and `DOMAIN_PROD` domains in .env)
-6. Push the repository into the client `[reponame]`
+6. Do not forget add the modified files and commit the changes to the repository!
+7. Push the repository into the client `[reponame]`
     - `git push -u origin 10.0`
 
 # Server configuration
