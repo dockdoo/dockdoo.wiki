@@ -20,7 +20,7 @@
 1. If you have not already done so, clone the dockdoo repo in your local machine
     - `git clone https://github.com/dockdoo/dockdoo.git`
 2. You must set `dockdoo-install` variables to access the private repository of the client
-    - version, gituser, gitpwd, produrl, testurl
+    - version, gituser, gitpwd
 3. Execute the script:`ssh root@remoteServer "bash -s" < ./dockdoo-install`
 4. Praise the Lord of dockdoo to work properly :pray:
 
