@@ -13,16 +13,18 @@
     - `git push -u origin 10.0`
 
 # Server configuration
-1. We must create an environment variable `CLIENT` with the repository name:
-    - edit `.bashrc (nano /root/.bashrc)` and add `export CLIENT="[reponame]"`
+~~1. We must create an environment variable `CLIENT` with the repository name:~~
+1. The environment variable is now created with the script dockdoo-install! :clap: 
 
 # Go!
 1. If you have not already done so, clone the dockdoo repo in your local machine
     - `git clone https://github.com/dockdoo/dockdoo.git`
-2. You must set `dockdoo-install` variables to access the private repository of the client
-    - `version, gituser, gitpwd`
-    - Alternatively you can use a token, that is, `https://<token>@github.com/` ... but be warned that the script is prepared for gituser/gitpwd by default.
-3. Execute the script:`ssh root@remoteServer "bash -s" < ./dockdoo-install`
+2. ~~You must set `dockdoo-install` variables to access the private repository of the client~~
+    ~~- `version, gituser, gitpwd`~~
+    ~~- Alternatively you can use a token, that is, `https://<token>@github.com/` ... but be warned that the script is prepared for gituser/gitpwd by default.~~
+2. The variables are now set as arguments in the dockdoo-install script
+3. Execute the script: ~~`ssh root@remoteServer "bash -s" < ./dockdoo-install`~~
+    - `ssh root@remoteServer "bash -s" -- < ./dockdoo-install "-t token -v version -o organization -c client"` (Note the `--` before the redirection `<`.
 4. Praise the Lord of dockdoo to work properly :pray:
 
 
